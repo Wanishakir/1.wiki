@@ -1,3 +1,5 @@
+Question 1 
+
 Find the torque required by the motor to full the mass m
 
 Pully Diameter is D=10cm
