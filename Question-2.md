@@ -1,6 +1,6 @@
 Choose adaptors for a system which has fallowing components
 
-(a) three servo motors (tower pro SG-90)
+(a) Three servo motors (tower pro SG-90)
 
 (b) 2 Dc gear motor of 300 rpm,12 volts
 
@@ -28,7 +28,9 @@ PIR sensor takes power from Arduino UNO so no saperate power supply
                                              
                                              =0.6A
            
-                         5v                                                                    
+                        
+
+                        5v                                                                    
   
  Servo motor has maximum load current =150mA  
                                      
